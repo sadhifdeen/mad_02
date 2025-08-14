@@ -37,7 +37,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
         modifier = modifier
     )
 }
-//bimsara gay
+//second commit
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
